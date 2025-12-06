@@ -1,0 +1,46 @@
+
+
+#img1{
+    width: 50px;
+    margin-right: 5px;
+    
+}
+nav{
+    padding: 10px;
+ z-index: 100;
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    top: 0px;
+    position: fixed;
+    background-color: rgba(238, 236, 239, 0.849);
+}
+.btngrp{
+margin-top: 5px;
+}
+.but{
+   top: 0;
+    padding: 5px 20px;
+    margin-right: 10px;
+    border-radius: 5px;
+    background-color: purple;
+    color: white;
+}
+a{
+color: black;
+text-decoration: none;
+margin-left: 20px;
+}
+a:hover{
+    text-decoration: underline;
+    position: relative;
+    color: purple;
+}
+.link{
+margin-top: 10px;
+}
+.pan{
+    font-size: 20px;
+    font-weight: bold;
+    color:purple;
+}

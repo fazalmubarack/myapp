@@ -1,0 +1,176 @@
+/* #root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  background-color: #f6f2f2;
+
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #f6f2f2;
+} */
+
+
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: #000;
+  color: #fff;
+}
+
+/* Background texture */
+.main-bg {
+  background: url("./assets/bg-pattern.png") repeat;
+}
+
+/* HEADER */
+.header {
+  background: #111;
+  padding: 20px 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header nav ul {
+  list-style: none;
+  display: flex;
+  gap: 40px;
+}
+
+.header li {
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.header .active {
+  color: #d4a448;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  padding: 60px 0;
+  background: url("./assets/bg-pattern.png");
+}
+
+.hero h1 {
+  font-size: 60px;
+  letter-spacing: 2px;
+}
+
+.menu-tabs {
+  margin-top: 30px;
+}
+
+.menu-tabs button {
+  padding: 10px 20px;
+  border: 1px solid #d4a448;
+  background: transparent;
+  color: #fff;
+  margin: 0 10px;
+  cursor: pointer;
+}
+
+.menu-tabs .active {
+  background: #d4a448;
+  color: #000;
+}
+
+/* MENU SECTION */
+.menu-container {
+  width: 70%;
+  margin: auto;
+  position: relative;
+  padding: 80px 0;
+}
+
+.decor-left {
+  position: absolute;
+  left: -80px;
+  top: 120px;
+  width: 150px;
+}
+
+.decor-right {
+  position: absolute;
+  right: -60px;
+  top: 250px;
+  width: 130px;
+}
+
+.section-title {
+  text-align: center;
+  color: #d4a448;
+  margin-bottom: 30px;
+  font-size: 35px;
+  letter-spacing: 2px;
+}
+
+.menu-item {
+  display: flex;
+  justify-content: space-between;
+  font-size: 22px;
+  border-bottom: 1px dashed #666;
+  padding-bottom: 5px;
+}
+
+.menu-list p {
+  margin-top: 5px;
+  color: #ccc;
+  font-size: 14px;
+}
+
+.salad-img {
+  width: 120px;
+  display: block;
+  margin: 20px auto;
+}
+
+/* FOOTER */
+.footer {
+  background: #111;
+  padding: 40px;
+  text-align: center;
+  margin-top: 60px;
+
+  display: flex;
+  justify-content: space-between;
+}
+
+.footer-logo {
+  font-size: 30px;
+  color: #d4a448;
+}
